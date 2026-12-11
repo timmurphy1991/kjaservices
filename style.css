@@ -51,7 +51,9 @@ display: block;
 .site-header {
 position: fixed;
 width: 100%;
-background: #f3f3f0;
+background: rgba(243,243,240,.9);
+backdrop-filter: blur(9px);
+-webkit-backdrop-filter: blur(9px);
 z-index: 1000;
 transition: background .3s ease;
 }
@@ -1788,7 +1790,22 @@ color: inherit;
 }
 
 .image-wrap {
+position: relative;
 overflow: hidden;
+}
+
+.image-wrap::after {
+content: "Explore";
+position: absolute;
+right: 0;
+bottom: 0;
+padding: .5rem 1rem;
+color: #fff;
+border-radius: 9px 0 0 0;
+background: #f75c03;
+font-size: .75rem;
+letter-spacing: .25em;
+text-transform: uppercase;
 }
 
 .image-wrap img {
